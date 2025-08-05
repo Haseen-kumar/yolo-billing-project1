@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Glass"
+    },
+    {
+      "id": 1,
+      "name": "Room Freshner"
+    },
+    {
+      "id": 2,
+      "name": "Sanitizer"
+    },
+    {
+      "id": 3,
+      "name": "Spoon"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
